@@ -63,6 +63,19 @@ Quick reference:
 
 ---
 
+## Skills
+
+Enforced by hooks wired in `.claude/settings.json` — `PostToolUse` (`log-edit.sh`) logs every edit, `Stop` (`check-readme-sync.sh`) blocks turn-end if code changed without a matching `readme/` update, `SessionStart` clears the log.
+
+| Skill file | Purpose |
+|---|---|
+| `.claude/skills/readme-sync/SKILL.md` | README update checklist — what the doc-sync Stop hook is enforcing |
+| `.claude/skills/ticket/SKILL.md` | Creating and linking GitHub issues |
+
+No vendored `.claude/plugins/` here (unlike some sibling projects) — nothing fabricated that isn't actually wired up in this repo.
+
+---
+
 ## Hard rules (API-specific)
 
 1. **Validation** — every mutable request body uses a class-validator DTO (`src/**/dto/*.dto.ts`) + the global `ValidationPipe({ whitelist: true, transform: true })` set in `main.ts`. class-validator only — no Joi, no zod.

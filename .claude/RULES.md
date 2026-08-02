@@ -93,7 +93,7 @@ If something close already exists, extend it instead of adding a near-duplicate.
 
 ## 9. Session bootstrap
 
-This file should be read at the start of every session working in this repo. If a `SessionStart` hook isn't configured yet, read it manually before starting work.
+This file is read at the start of every session working in this repo. The `SessionStart` hook (`.claude/settings.json`) clears the per-session edit log used by the doc-sync enforcement in §1 — see `.claude/skills/readme-sync/SKILL.md`.
 
 ---
 
