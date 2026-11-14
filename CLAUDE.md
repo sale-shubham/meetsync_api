@@ -4,7 +4,7 @@ This file is the single source of truth for Claude Code in this project.
 Whenever code, logic, or flow changes — update the relevant README(s) listed below **in the same operation**.
 
 ---
-
+hello
 ## Project type
 
 **Framework:** `nestjs` (TypeScript)
